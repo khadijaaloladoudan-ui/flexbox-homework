@@ -1,0 +1,116 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: all 0.3s;
+    font-family:cursive;
+}
+
+header{
+    padding: 12px 35px;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    width: 100%;
+}
+
+
+header nav a{
+    text-decoration: none;
+    padding: 6px;
+    margin: 6px;
+    border-radius: 12px;
+    color: white;
+}
+
+header nav a:hover{
+    background-color: rgb(139, 105, 60);
+    color: black;
+}
+
+.search{
+    padding: 4px;
+    border-radius: 8px;
+    border: none;
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-direction: column;
+    background-image: url(../../../../Downloads/watches-bg.jpg);
+    background-position: center;
+    min-height: 100vh;
+    background-size: cover;
+}
+
+.container h1{
+color: white;
+-webkit-text-stroke: black;
+}
+
+.container p{
+    color: white;
+    text-shadow: 0 0 5px black;
+}
+
+.btn{
+    min-width: 100px;
+    border-radius: 8px;
+    padding: 4px 8px;
+    background-color: white;
+    color: burlywood;
+    border: 2px solid black;
+    user-select: none;
+    cursor: pointer;
+    text-align: center;
+    font-size: 18px;
+}
+
+.prodects{
+    padding: 35px;
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+
+.prodects .card{
+    width: 300px;
+    background-color: burlywood;
+    box-shadow: 0 0 10px #00000088;
+    border-radius: 30px;
+    padding: 20px;
+    margin: 20px;
+}
+
+.prodects .card img{
+    width: 100%;
+    border-radius: 8px;
+}
+
+.prodects .card button{
+    width: 100%;
+}
+
+.prodects .card h1{
+    color: rgb(103, 65, 15);
+    padding: 8px;
+    margin: 8px;
+    font-size: 30px;
+    font-weight: lighter;
+}
+
+.prodects{
+    background-color: black;
+}
+
+
+
